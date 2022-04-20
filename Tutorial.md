@@ -31,15 +31,15 @@ Using the naming conventions in the supplied mode file,
 -   All other output files are placed in the ACmulti_output folder,
     including
 
-    -   Kpos.xls, the positions of the kmers in the reference sequence
+    -   _**Kpos.xls**_, the positions of the kmers in the reference sequence
 
         -   This should be the same as the kpos file in the refefences
             folder
 
-    -   Primers_out.xls, first position, end position, direction (left
+    -   _**Primers_out.xls**_, first position, end position, direction (left
         or right) in tab-delimited format with headers.
 
-    -   qnotk contains qnotk files for the filtered query sequences,
+    -   _**qnotk**_ contains qnotk files for the filtered query sequences,
         meaning they are kmers found in the query sequences but not in
         the reference sequence
 
@@ -51,7 +51,7 @@ Using the naming conventions in the supplied mode file,
             calculated positions in Wuhan reference sequence based on
             primer location
 
-    -   kandq contains kandq files for the filtered query sequences,
+    -   _**kandq**_ contains kandq files for the filtered query sequences,
         meaning they are kmers found in both the query sequences and the
         reference sequence
 
@@ -65,7 +65,7 @@ Using the naming conventions in the supplied mode file,
 
         -   Only printed if *bigoutput* parameter is true
 
-    -   Kcounts contains kcount files for the filtered query sequences,
+    -   _**Kcounts**_ contains kcount files for the filtered query sequences,
         labeled left or right with klen and seqfile name, .xls at end,
         in tab-delimited format with headers.
 
@@ -78,7 +78,7 @@ Using the naming conventions in the supplied mode file,
 
         -   Only printed if *bigoutput* parameter is true
 
-    -   Pcounts contain primer location and count found in filtered
+    -   _**Pcounts**_ contain primer location and count found in filtered
         query sequence file
 
         -   This count is used to identify read counts
@@ -88,18 +88,6 @@ sequence, references, and control file parameter settings. (bigoutput is
 false; qnotkmode is false but was run previously to produce the
 qfilters)
 
-
-> 1. _**Kpos.xls**_, the positions of the kmers in the reference sequence. This should be the same as the kpos file in the refefences folder
-> 1. _**Primers_out.xls**_, first position, end position, direction (left or right) in tab-delimited format with headers. 
-> 1. _**qnotk**_ contains qnotk files for the filtered query sequences, meaning they are kmers found in the query sequences but not in the reference sequence. labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers. Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location 
-> 1. _**kandq**_ contains kandq files for the filtered query sequences, meaning they are kmers found in both the query sequences and the reference sequence
-labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers.
-Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location
-Only printed if bigoutput parameter is true
-> 1. _**Kcounts**_ contains kcount files for the filtered query sequences, labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers.Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location. Contains all primers found in either qnotk or kandq. Only printed if bigoutput parameter is true
-> 1. _**Pcounts**_ contain primer location and count found in filtered query sequence file. This count is used to identify read counts
-
-The provided folder structure contains the output expected with the sequence, references, and control file parameter settings. (bigoutput is false; qnotkmode is false but was run previously to produce the qfilters)
 
 # Control Parameters
 ## Variables likely to change in the control file
