@@ -32,15 +32,20 @@ The provided folder structure contains the output expected with the sequence, re
 
 # Control Parameters
 ## Key variables likely to change in the control file
+
 _qminprint = 1_
 * don’t print qmers less than this to kcount file for the query and related kmer sets
+
 _limitseqs = 50_
 * just limit the number of seqs to look at for testing if you have a really big set of sequence files
+
 _runorient = right_
 * either right or left, to control the orientation of analysis
+
 _qnotkmode = t_
 * control run so don't repeat creation of qfilters
 * t, T, true, True, TRUE accepted
+
 _bigoutput= t_
 * don't output big kcount and kandq files if we don't need them
 
