@@ -9,7 +9,7 @@ The globals package uses control, mode, and factory files to introduce environme
 * The factory file is meant to set what the parameters, their type, and any bounds should be. It is meant to not be messed with and is not really implemented here. 
 Using the naming conventions in the supplied mode file, 
 *sequences are in fastq format with .fq ending, and are found in the sequences folder. 
-* Reference files are in the references folder and include: 
+*Reference files are in the references folder and include 
 *the WuhanHu1 sequence in fasta format; 
 *left_primers.txt and right_primers.txt (tab-delimited start and stop in WuhanHu1 reference, no header); 
 o	the WuhanWu1_kpos.xls kmer, count, positions (tab-delimited, with header); 
