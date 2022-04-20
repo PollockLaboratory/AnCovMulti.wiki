@@ -166,5 +166,17 @@ if right, the second kmer match + klen must be a primer end boundary
 -   The remaining variables are less important and all variables are
     explained in the mode file
 
+# Code
+Three folders of code are provided
+1. **AnCovMulti**
+1. **seqmerAC** 
+1. **globals**
+
+These contain, respectively, the files AnCovMulti.go, seqmerAC.go, and globals.go. 
+
+The AnCovMulti folder also contains the binary AnCovMulti file, compiled on macOS version 10.15.5, go1.14.4 downloaded June 1 2020. 
+
+Information about the Go programming language can be found at [Go](http://golang.org/). 
+
 # Future
 The near-term aim is to automate the variant analysis, which will output a list of variants of interest along with their position in the reference, what they changed from and into in nucleotides and amino acids (if in protein, also listed). Further, the filenames will be translated into human readable identifiers, such as day of sampling and source, and the frequencies will be provided across the files. There will also be a similar file with more details, such as left and right primer source, R1 and R2 for Illumina files, the mean count of the variant, or min and max, or best estimate, the number of reads of that read type, and the number of reference reads of that read type. Finally, we will address the Minion reads and figure out reasonable parameter settings for them.
