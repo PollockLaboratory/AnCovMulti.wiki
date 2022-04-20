@@ -157,7 +157,7 @@ if right, the second kmer match + klen must be a primer end boundary
 
 # Code
 Three folders of [source code](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src) are provided
-1. **[AnCovMulti](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src/AnCovMulti)**
+* **[AnCovMulti](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src/AnCovMulti)**
 
 along with two support packages
 1. **[seqmerAC](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src/seqmerAC)** 
@@ -165,7 +165,7 @@ along with two support packages
 
 These contain, respectively, the files AnCovMulti.go, seqmerAC.go, and globals.go. 
 
-The AnCovMulti folder also contains the binary AnCovMulti file, compiled on macOS version 10.15.5, go1.14.4 downloaded June 1 2020. 
+The AnCovMulti folder also contains the [binary](https://github.com/PollockLaboratory/AnCovMulti/blob/main/src/AnCovMulti/AnCovMulti) AnCovMulti file, compiled on macOS version 10.15.5, go1.14.4 downloaded June 1 2020. 
 
 Information about the Go programming language can be found at [Go](http://golang.org/). 
 
