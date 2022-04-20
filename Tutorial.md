@@ -21,9 +21,7 @@ Using the naming conventions in the supplied mode file,
 > 1. Kpos.xls, the positions of the kmers in the reference sequence
 > 1. This should be the same as the kpos file in the refefences folder
 > 1. Primers_out.xls, first position, end position, direction (left or right) in tab-delimited format with headers. 
-> 1. qnotk contains qnotk files for the filtered query sequences, meaning they are kmers found in the query sequences but not in the reference sequence
-> 1. labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers.
-> 1. Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location 
+> 1. qnotk contains qnotk files for the filtered query sequences, meaning they are kmers found in the query sequences but not in the reference sequence. labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers. Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location 
 > 1. kandq contains kandq files for the filtered query sequences, meaning they are kmers found in both the query sequences and the reference sequence
 labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers.
 Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location
