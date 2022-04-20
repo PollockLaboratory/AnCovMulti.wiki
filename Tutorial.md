@@ -10,7 +10,7 @@ The globals package uses control, mode, and factory files to introduce environme
 Using the naming conventions in the supplied mode file, 
 *sequences are in fastq format with .fq ending, and are found in the sequences folder. 
 * Reference files are in the references folder and include: 
-**the WuhanHu1 sequence in fasta format; 
+** the WuhanHu1 sequence in fasta format; 
 o	left_primers.txt and right_primers.txt (tab-delimited start and stop in WuhanHu1 reference, no header); 
 o	the WuhanWu1_kpos.xls kmer, count, positions (tab-delimited, with header); 
 o	SequenceDayTranslation.txt in tab-delimited format; 
