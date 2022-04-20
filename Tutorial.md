@@ -34,6 +34,7 @@ Using the naming conventions in the supplied mode file,
 > 1. Only printed if bigoutput parameter is true
 > 1. Pcounts contain primer location and count found in filtered query sequence file
 > 1. This count is used to identify read counts
+
 The provided folder structure contains the output expected with the sequence, references, and control file parameter settings. (bigoutput is false; qnotkmode is false but was run previously to produce the qfilters)
 
 
