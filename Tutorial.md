@@ -3,13 +3,13 @@ This tutorial describes the functionality of [AnCovMulti v0.1](https://github.co
 [AnCovMulti](https://github.com/PollockLaboratory/AnCovMulti) reads in multiple sequence read files, applies stringent filters to amplicon reads, and outputs regions that do not map to a reference sequence. It is aimed to build libraries of variants using kmers as a fast mapping tool, and to allow evaluation of the context in which variants are found. At this time, it has been set up and tested on fastq format sequences from Illumina, using 14mers. It is written in the language Go [or Golang] and takes about 6 seconds to run on a 2019 Mac Pro (3.5 GHz 8 core Intel Xeon W) for the test case of 5 Illumina sequence read files with filters already constructed. 
 # Input and Output File Structure
 AnCovMulti imports a number of standard packages as well as the custom globals and seqmerAC packages, which should be included in the release. 
-The globals package uses control, mode, and factory files to introduce environmental parameters, and these files must be included in the top-level folder. Parameters settings are in the form “name = value”, and if a required parameter is not in the mode or control file the program will barf. The program will also barf if the value cannot be converted to the expected type, but other than that there is no parameter checking. Parameters are set to their last set value, and lines are not read past a hashtag. 
-* The control file is the last parameter file read, and the parameter choices here will override any previous choices. Ideally it will be used to control most parameter changes among runs. 
-* The mode file is meant to set the type of analysis being done, and the structure of the files. A lot of parameters are set in it. They are organized with headers. 
-* The factory file is meant to set what the parameters, their type, and any bounds should be. It is meant to not be messed with and is not really implemented here. 
+The _**globals package**_ uses control, mode, and factory files to introduce environmental parameters, and these files must be included in the top-level folder. Parameters settings are in the form “name = value”, and if a required parameter is not in the mode or control file the program will barf. The program will also barf if the value cannot be converted to the expected type, but other than that there is no parameter checking. Parameters are set to their last set value, and lines are not read past a hashtag. 
+* The **control** file is the last parameter file read, and the parameter choices here will override any previous choices. Ideally it will be used to control most parameter changes among runs. 
+* The **mode** file is meant to set the type of analysis being done, and the structure of the files. A lot of parameters are set in it. They are organized with headers. 
+* The **factory** file is meant to set what the parameters, their type, and any bounds should be. It is meant to not be messed with and is not really implemented here. 
 Using the naming conventions in the supplied mode file, 
-* sequences are in fastq format with .fq ending, and are found in the sequences folder. 
-* Reference files are in the references folder and include 
+* **sequences** are in fastq format with .fq ending, and are found in the sequences folder. 
+* **Reference files** are in the references folder and include 
     -   the _**WuhanHu1**_ sequence in fasta format;
 
     -   _**left_primers.txt**_ and _**right_primers.txt**_ (tab-delimited start and
