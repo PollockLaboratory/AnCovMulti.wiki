@@ -91,52 +91,6 @@ if left, the first kmer match must be a primer start
 
 if right, the second kmer match + klen must be a primer end boundary
 
--   **Query filter boundary** parameters
-
-    -   minseq = 247
-
-        -   Illumina length minimum for 250 bp runs
-
-    -   minmatch = 50
-
-        -   the number of kmer matches in a read (matchcount) cannot be
-            less than this
-
-    -   maxmisses = 42
-
-        -   the number of misses is possible - matchcount + 1
-
-    -   the firstmatch and lastmatch are the order of reference kmers
-        found in the query sequence
-
-    -   first and second are whichever of these are first and second in
-        order in the Wuhan reference sequence
-
-    -   Wudiffmax = 254
-
-        -   the difference between the second and first + klen cannot be
-            more than this
-
-    -   maxfirsthit = 2
-
-        -   the read position of the Wuhan first kmer cannot be greater
-            than this
-
-    -   minlasthit = 219
-
-        -   the read position of the Wuhan first kmer cannot be greater
-            than this
-
-    -   posdiff is the lastposition - sequence length + klen -1
-
-    -   minposdiff = -16
-
-        -   posdiff can\'t be less than this
-
-    -   if left, the first kmer match must be a primer start
-
-    -   if right, the second kmer match + klen must be a primer end
-        boundary
 
 -   The remaining variables are less important and all variables are
     explained in the mode file
