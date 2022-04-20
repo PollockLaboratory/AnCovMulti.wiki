@@ -65,19 +65,25 @@ _printNs = false_
 ## Query filter boundary parameters  
 _minseq = 247_	
 * Illumina length minimum for 250 bp runs
+
 _minmatch = 50_	
 * the number of kmer matches in a read (matchcount) cannot be less than this
+
 _maxmisses = 42_
 * the number of misses is possible - matchcount + 1
 * the firstmatch and lastmatch are the order of reference kmers found in the query sequence
 * first and second are whichever of these are first and second in order in the Wuhan reference sequence
+
 _Wudiffmax = 254_
 * the difference between the second and first + klen cannot be more than this
+
 _maxfirsthit = 2_
 * the read position of the Wuhan first kmer cannot be greater than this
+
 _minlasthit = 219_
 * the read position of the Wuhan first kmer cannot be greater than this
 * posdiff is the lastposition - sequence length + klen -1
+
 _minposdiff = -16_
 * posdiff can't be less than this
 
