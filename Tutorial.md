@@ -165,7 +165,7 @@ along with two support packages
 
 These contain, respectively, the files AnCovMulti.go, seqmerAC.go, and globals.go. 
 
-The AnCovMulti folder also contains the [binary](https://github.com/PollockLaboratory/AnCovMulti/blob/main/src/AnCovMulti/AnCovMulti) AnCovMulti file, compiled on macOS version 10.15.5, go1.14.4 downloaded June 1 2020. 
+The AnCovMulti folder also contains the [binary](https://github.com/PollockLaboratory/AnCovMulti/blob/main/src/AnCovMulti/AnCovMulti) AnCovMulti file, compiled on _macOS version 10.15.5_ and using _go1.14.4_ downloaded June 1 2020. 
 
 Information about the Go programming language can be found at [Go](http://golang.org/). 
 
