@@ -30,6 +30,20 @@ Only printed if bigoutput parameter is true
 
 The provided folder structure contains the output expected with the sequence, references, and control file parameter settings. (bigoutput is false; qnotkmode is false but was run previously to produce the qfilters)
 
+#Control Parameters
+## Key variables likely to change in the control file
+_qminprint = 1_
+* don’t print qmers less than this to kcount file for the query and related kmer sets
+_limitseqs = 50_
+* just limit the number of seqs to look at for testing if you have a really big set of sequence files
+_runorient = right_
+* either right or left, to control the orientation of analysis
+_qnotkmode = t_
+* control run so don't repeat creation of qfilters
+* t, T, true, True, TRUE accepted
+_bigoutput= t_
+* don't output big kcount and kandq files if we don't need them
+
 
 # Future
 The near-term aim is to automate the variant analysis, which will output a list of variants of interest along with their position in the reference, what they changed from and into in nucleotides and amino acids (if in protein, also listed). Further, the filenames will be translated into human readable identifiers, such as day of sampling and source, and the frequencies will be provided across the files. There will also be a similar file with more details, such as left and right primer source, R1 and R2 for Illumina files, the mean count of the variant, or min and max, or best estimate, the number of reads of that read type, and the number of reference reads of that read type. Finally, we will address the Minion reads and figure out reasonable parameter settings for them.
