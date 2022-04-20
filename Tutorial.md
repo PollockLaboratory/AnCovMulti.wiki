@@ -31,7 +31,7 @@ Only printed if bigoutput parameter is true
 The provided folder structure contains the output expected with the sequence, references, and control file parameter settings. (bigoutput is false; qnotkmode is false but was run previously to produce the qfilters)
 
 # Control Parameters
-## Key variables likely to change in the control file
+## Variables likely to change in the control file
 
 _qminprint = 1_
 * don’t print qmers less than this to kcount file for the query and related kmer sets
@@ -48,6 +48,22 @@ _qnotkmode = t_
 
 _bigoutput= t_
 * don't output big kcount and kandq files if we don't need them
+
+## Variables not likely to change 
+
+_klen = 14_
+* klen needs to match the reference inputs or things will be a mess
+
+_left = left_
+
+_right = right_
+* left and right need to match the reference input or it will be a mess
+
+_printNs = false_
+* do you really ever want to print kmers with Ns I them? Probably not. 
+
+_right = right_
+* left and right need to match the reference input or it will be a mess
 
 
 # Future
