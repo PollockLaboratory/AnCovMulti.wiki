@@ -10,12 +10,12 @@ The globals package uses control, mode, and factory files to introduce environme
 Using the naming conventions in the supplied mode file, 
 * sequences are in fastq format with .fq ending, and are found in the sequences folder. 
 * Reference files are in the references folder and include 
-> 1. * the WuhanHu1 sequence in fasta format; 
-> 1. * left_primers.txt and right_primers.txt (tab-delimited start and stop in WuhanHu1 reference, no header); 
-> 1. * the WuhanWu1_kpos.xls kmer, count, positions (tab-delimited, with header); 
-> 1. * SequenceDayTranslation.txt in tab-delimited format; 
-> 1. * filterseqs_2020-10-14_CO.xls list of filter names on different lines, not used but required; 
-> 1. * and kcounts14_WuhanHu1_14Oct2020.xls which is not used and is the same as the kpos file without the positions.
+> 1. the WuhanHu1 sequence in fasta format; 
+> 1. left_primers.txt and right_primers.txt (tab-delimited start and stop in WuhanHu1 reference, no header); 
+> 1. the WuhanWu1_kpos.xls kmer, count, positions (tab-delimited, with header); 
+> 1. SequenceDayTranslation.txt in tab-delimited format; 
+> 1. filterseqs_2020-10-14_CO.xls list of filter names on different lines, not used but required; 
+> 1. and kcounts14_WuhanHu1_14Oct2020.xls which is not used and is the same as the kpos file without the positions.
 * Query sequence filter files, when produced, are placed into the qfilter folder. They are later read from the same folder.
 * All other output files are placed in the ACmulti_output folder, including
 * Kpos.xls, the positions of the kmers in the reference sequence
