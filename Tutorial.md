@@ -30,7 +30,7 @@ Only printed if bigoutput parameter is true
 
 The provided folder structure contains the output expected with the sequence, references, and control file parameter settings. (bigoutput is false; qnotkmode is false but was run previously to produce the qfilters)
 
-#Control Parameters
+# Control Parameters
 ## Key variables likely to change in the control file
 _qminprint = 1_
 * don’t print qmers less than this to kcount file for the query and related kmer sets
