@@ -1,6 +1,41 @@
 This tutorial describes the functionality of [AnCovMulti v0.1](https://github.com/PollockLaboratory/AnCovMulti)
 # Summary
 [AnCovMulti](https://github.com/PollockLaboratory/AnCovMulti) reads in multiple sequence read files, applies stringent filters to amplicon reads, and outputs regions that do not map to a reference sequence. It is aimed to build libraries of variants using kmers as a fast mapping tool, and to allow evaluation of the context in which variants are found. At this time, it has been set up and tested on fastq format sequences from Illumina, using 14mers. It is written in the language Go [or Golang] and takes about 6 seconds to run on a 2019 Mac Pro (3.5 GHz 8 core Intel Xeon W) for the test case of 5 Illumina sequence read files with filters already constructed. 
+Input and Output File Structure
+AnCovMulti imports a number of standard packages as well as the custom globals and seqmerAC packages, which should be included in the release. 
+The globals package uses control, mode, and factory files to introduce environmental parameters, and these files must be included in the top-level folder. Parameters settings are in the form “name = value”, and if a required parameter is not in the mode or control file the program will barf. The program will also barf if the value cannot be converted to the expected type, but other than that there is no parameter checking. Parameters are set to their last set value, and lines are not read past a hashtag. 
+•	The control file is the last parameter file read, and the parameter choices here will override any previous choices. Ideally it will be used to control most parameter changes among runs. 
+•	The mode file is meant to set the type of analysis being done, and the structure of the files. A lot of parameters are set in it. They are organized with headers. 
+•	The factory file is meant to set what the parameters, their type, and any bounds should be. It is meant to not be messed with and is not really implemented here. 
+Using the naming conventions in the supplied mode file, 
+•	sequences are in fastq format with .fq ending, and are found in the sequences folder. 
+•	Reference files are in the references folder and include: 
+o	the WuhanHu1 sequence in fasta format; 
+o	left_primers.txt and right_primers.txt (tab-delimited start and stop in WuhanHu1 reference, no header); 
+o	the WuhanWu1_kpos.xls kmer, count, positions (tab-delimited, with header); 
+o	SequenceDayTranslation.txt in tab-delimited format; 
+o	filterseqs_2020-10-14_CO.xls list of filter names on different lines, not used but required; 
+o	and kcounts14_WuhanHu1_14Oct2020.xls which is not used and is the same as the kpos file without the positions.
+•	Query sequence filter files, when produced, are placed into the qfilter folder. They are later read from the same folder.
+•	All other output files are placed in the ACmulti_output folder, including
+o	Kpos.xls, the positions of the kmers in the reference sequence
+	This should be the same as the kpos file in the refefences folder
+o	Primers_out.xls, first position, end position, direction (left or right) in tab-delimited format with headers. 
+o	qnotk contains qnotk files for the filtered query sequences, meaning they are kmers found in the query sequences but not in the reference sequence
+	labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers.
+	Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location 
+o	kandq contains kandq files for the filtered query sequences, meaning they are kmers found in both the query sequences and the reference sequence
+	labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers.
+	Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location
+	Only printed if bigoutput parameter is true
+o	Kcounts contains kcount files for the filtered query sequences, labeled left or right with klen and seqfile name, .xls at end, in tab-delimited format with headers.
+	Kmer sequence, count in filtered query sequences, first kmer location in WuhanHu1 ref, read count (from pcounts file), calculated positions in Wuhan reference sequence based on primer location
+	Contains all primers found in either qnotk or kandq
+	Only printed if bigoutput parameter is true
+o	Pcounts contain primer location and count found in filtered query sequence file
+	This count is used to identify read counts
+The provided folder structure contains the output expected with the sequence, references, and control file parameter settings. (bigoutput is false; qnotkmode is false but was run previously to produce the qfilters)
+
 
 # Future
 The near-term aim is to automate the variant analysis, which will output a list of variants of interest along with their position in the reference, what they changed from and into in nucleotides and amino acids (if in protein, also listed). Further, the filenames will be translated into human readable identifiers, such as day of sampling and source, and the frequencies will be provided across the files. There will also be a similar file with more details, such as left and right primer source, R1 and R2 for Illumina files, the mean count of the variant, or min and max, or best estimate, the number of reads of that read type, and the number of reference reads of that read type. Finally, we will address the Minion reads and figure out reasonable parameter settings for them.
