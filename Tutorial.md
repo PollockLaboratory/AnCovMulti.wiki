@@ -26,10 +26,10 @@ Using the naming conventions in the supplied mode file,
     -   and _**kcounts14_WuhanHu1_14Oct2020.xls**_ which is not used and is
         the same as the kpos file without the positions.
 
--   Query sequence filter files, when produced, are placed into the
+-   **Query sequence filter** files, when produced, are placed into the
     qfilter folder. They are later read from the same folder.
 
--   All **other output files** are placed in the ACmulti_output folder,
+-   All **other output** files are placed in the ACmulti_output folder,
     including
 
     -   _**Kpos.xls**_, the positions of the kmers in the reference sequence
