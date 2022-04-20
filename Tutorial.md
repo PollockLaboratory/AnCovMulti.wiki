@@ -10,27 +10,20 @@ The globals package uses control, mode, and factory files to introduce environme
 Using the naming conventions in the supplied mode file, 
 * sequences are in fastq format with .fq ending, and are found in the sequences folder. 
 * Reference files are in the references folder and include 
-> 1. the _**WuhanHu1**_ reference sequence in fasta format; 
-> 1. _**left_primers.txt**_ and _**right_primers.txt**_ (tab-delimited start and stop in WuhanHu1 reference, no header); 
-> 1. the _**WuhanWu1_kpos.xls**_ kmer, count, positions (tab-delimited, with header); 
-> 1. _**SequenceDayTranslation.txt**_ in tab-delimited format; 
-> 1. _**filterseqs_2020-10-14_CO.xls**_ list of filter names on different lines, not used but required; 
-> 1. and _**kcounts14_WuhanHu1_14Oct2020.xls**_ which is not used and is the same as the kpos file without the positions.
+    -   the _**WuhanHu1**_ sequence in fasta format;
 
-    -   the WuhanHu1 sequence in fasta format;
-
-    -   left_primers.txt and right_primers.txt (tab-delimited start and
+    -   _**left_primers.txt**_ and _**right_primers.txt**_ (tab-delimited start and
         stop in WuhanHu1 reference, no header);
 
-    -   the WuhanWu1_kpos.xls kmer, count, positions (tab-delimited,
+    -   the _**WuhanWu1_kpos.xls**_ kmer, count, positions (tab-delimited,
         with header);
 
-    -   SequenceDayTranslation.txt in tab-delimited format;
+    -   _**SequenceDayTranslation.txt**_ in tab-delimited format;
 
-    -   filterseqs_2020-10-14_CO.xls list of filter names on different
+    -   _**filterseqs_2020-10-14_CO.xls**_ list of filter names on different
         lines, not used but required;
 
-    -   and kcounts14_WuhanHu1_14Oct2020.xls which is not used and is
+    -   and _**kcounts14_WuhanHu1_14Oct2020.xls**_ which is not used and is
         the same as the kpos file without the positions.
 
 * Query sequence filter files, when produced, are placed into the qfilter folder. They are later read from the same folder.
