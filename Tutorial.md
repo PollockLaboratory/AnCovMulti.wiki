@@ -27,7 +27,8 @@ Using the naming conventions in the supplied mode file,
         the same as the kpos file without the positions.
 
 * Query sequence filter files, when produced, are placed into the qfilter folder. They are later read from the same folder.
-* All other output files are placed in the ACmulti_output folder, including
+-   All other output files are placed in the ACmulti_output folder,
+    including
  -   Kpos.xls, the positions of the kmers in the reference sequence
 
         -   This should be the same as the kpos file in the refefences
