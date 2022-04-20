@@ -156,10 +156,10 @@ if right, the second kmer match + klen must be a primer end boundary
     explained in the mode file
 
 # Code
-Three folders of [source code](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src) are provided
+Three folders of [source code](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src) are provided, the **main** code
 * **[AnCovMulti](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src/AnCovMulti)**
 
-along with two support packages
+along with two support **packages**
 1. **[seqmerAC](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src/seqmerAC)** 
 1. **[globals](https://github.com/PollockLaboratory/AnCovMulti/tree/main/src/globals)**
 
